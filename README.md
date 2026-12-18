@@ -58,6 +58,8 @@ Clear the registration form.
 <img width="1365" height="499" alt="image" src="https://github.com/user-attachments/assets/60841ced-4a59-4292-9d2c-4f20e2040617" />
 
 
+
+
 **📚 What I Learned**
 
 While creating this mini project, I learned:
